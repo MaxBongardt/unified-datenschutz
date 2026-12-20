@@ -3,52 +3,376 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datenschutzerklärung – [App-Name]</title>
+  <title>Datenschutzerklärung – UNIFIED AI</title>
   <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      line-height: 1.6;
-      max-width: 780px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #1f2937;
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
     }
-    h1, h2 { line-height: 1.25; }
-    h1 { margin-bottom: 0.25rem; }
-    .meta { color: #6b7280; font-size: 0.95rem; margin-bottom: 2rem; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --text: #e2e8f0;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 4rem;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      line-height: 1.3;
+      margin: 2.25rem 0 0.75rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1.1rem;
+      line-height: 1.35;
+      margin: 1.5rem 0 0.5rem;
+    }
+    p {
+      margin: 0.75rem 0;
+    }
+    ul {
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.5rem;
+    }
+    li {
+      margin: 0.35rem 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    a:hover {
+      text-decoration: none;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
+    .placeholder {
+      background-color: rgba(234, 179, 8, 0.2);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
   </style>
 </head>
 <body>
-  <h1>Datenschutzerklärung für [App-Name]</h1>
-  <p class="meta">Stand: [TT.MM.JJJJ]</p>
+  <main>
+    <header>
+      <h1>Datenschutzerklärung für UNIFIED AI</h1>
+      <p class="meta">Stand: 20. Dezember 2026</p>
+    </header>
 
-  <h2>1. Verantwortliche Stelle</h2>
-  <p>
-    [Name / Firma / Einzelunternehmen]<br>
-    [Straße, Hausnummer]<br>
-    [PLZ, Ort, Land]<br>
-    E-Mail: [Kontakt-E-Mail]
-  </p>
+    <section>
+      <h2>1. Verantwortlicher</h2>
+      <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit der Nutzung der App UNIFIED AI ist:</p>
+      <div class="card">
+        <p style="margin-top: 0;">
+          <strong>Maximilian Bongardt</strong><br>
+          Schulstraße 2<br>
+          55758 Schauren<br>
+          Deutschland
+        </p>
+        <p style="margin-bottom: 0;">
+          E-Mail: <a href="mailto:unified@gmx.de">unified@gmx.de</a>
+        </p>
+      </div>
+      <p>UNIFIED AI wird derzeit von Maximilian Bongardt als Privatperson betrieben.</p>
+      <p>Ein Datenschutzbeauftragter wurde nicht bestellt.</p>
+    </section>
 
-  <h2>2. Erhebung und Verarbeitung von Daten</h2>
-  <p>
-    Die App <strong>[App-Name]</strong> verarbeitet Daten gemäß den geltenden Datenschutzgesetzen und Store-Richtlinien.
-  </p>
-  <p>
-    <strong>[Variante A – Offline/Ohne Datenerhebung]:</strong> Diese App erhebt, speichert, überträgt oder teilt keine personenbezogenen oder sensiblen Nutzer- oder Gerätedaten auf eigenen Servern.
-  </p>
-  <p>
-    <strong>[Variante B – Mit SDKs/Diensten]:</strong> Technische Daten (z. B. IP-Adresse, Geräte-/OS-Infos, Absturzberichte) können an folgende Empfängerkategorien übermittelt werden: [z. B. Firebase Crashlytics, AdMob, Google Play Billing].
-  </p>
+    <section>
+      <h2>2. Allgemeine Hinweise zur Datenverarbeitung</h2>
+      <p>Der Schutz deiner personenbezogenen Daten ist uns wichtig. Wir verarbeiten personenbezogene Daten ausschließlich im Rahmen der geltenden gesetzlichen Datenschutzvorschriften, insbesondere der Datenschutz-Grundverordnung (DSGVO) und des Bundesdatenschutzgesetzes (BDSG).</p>
+      <p>Diese Datenschutzerklärung informiert darüber, welche personenbezogenen Daten bei der Nutzung von UNIFIED AI erhoben, verarbeitet und gegebenenfalls an Dritte übermittelt werden.</p>
+      <p>UNIFIED AI ist eine Fitness- und Sportanwendung, die Nutzern dabei hilft, ihre sportlichen Aktivitäten und ihr Krafttraining miteinander zu verbinden. Hierzu werden individuelle Trainingspläne erstellt und KI-gestützte Funktionen bereitgestellt.</p>
+    </section>
 
-  <h2>3. Zwecke und Speicherdauer</h2>
-  <p>
-    Daten werden nur zur Bereitstellung der App-Funktionen, Fehlerbehebung, Sicherheit oder Abrechnung verarbeitet. Lokale Daten verbleiben bis zum Löschen oder zur Deinstallation auf dem Gerät.
-  </p>
+    <section>
+      <h2>3. Welche personenbezogenen Daten wir verarbeiten</h2>
 
-  <h2>4. Rechte und Kontakt</h2>
-  <p>
-    Sie haben im Rahmen der gesetzlichen Vorgaben Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit sowie Beschwerde bei einer Aufsichtsbehörde. Kontakt: <a href="mailto:[Kontakt-E-Mail]">[Kontakt-E-Mail]</a>.
-  </p>
+      <h3>3.1 Registrierung und Benutzerkonto</h3>
+      <p>Bei der Registrierung und Nutzung eines Benutzerkontos können folgende Daten verarbeitet werden:</p>
+      <ul>
+        <li>E-Mail-Adresse</li>
+        <li>Passwort beziehungsweise verschlüsselt gespeicherte Authentifizierungsdaten</li>
+        <li>Benutzername oder frei gewählter Anzeigename</li>
+        <li>Alter</li>
+        <li>Geschlecht</li>
+      </ul>
+      <p>Die Registrierung und Authentifizierung erfolgen über Firebase Authentication.</p>
+      <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung beziehungsweise Durchführung vorvertraglicher Maßnahmen).</p>
+
+      <h3>3.2 Sportliche und körperbezogene Angaben</h3>
+      <p>Im Rahmen des Onboardings erhebt UNIFIED AI Informationen, um individuelle Trainingspläne erstellen zu können.</p>
+      <p>Dazu gehören insbesondere:</p>
+      <ul>
+        <li>Ausgeübte Sportart und Sportkategorie</li>
+        <li>Trainingsziele neben der Hauptsportart</li>
+        <li>Persönliche sportliche Ziele</li>
+        <li>Teilnahme an Wettkämpfen</li>
+        <li>Geplante Wettkampftermine</li>
+        <li>Anzahl der wöchentlichen Trainingseinheiten</li>
+        <li>Trainingsort beziehungsweise Training im Verein oder zu Hause</li>
+        <li>Verfügbares Trainingsequipment</li>
+        <li>Dauer der bisherigen Sportausübung</li>
+        <li>Angaben zur Zufriedenheit mit dem bisherigen Trainingsplan</li>
+        <li>Körpergewicht</li>
+        <li>Körpergröße</li>
+        <li>Alter</li>
+      </ul>
+      <p>Diese Informationen werden zur Personalisierung der Trainingsplanung und zur Verbesserung der Nutzererfahrung verwendet.</p>
+
+      <h3>3.3 Trainings- und Fortschrittsdaten</h3>
+      <p>Bei der Nutzung der App können weitere Informationen gespeichert werden, insbesondere:</p>
+      <ul>
+        <li>Erstellte Trainingspläne</li>
+        <li>Absolvierte Trainingseinheiten</li>
+        <li>Trainingshistorie</li>
+        <li>Trainingsfortschritte</li>
+        <li>Dokumentierte Trainingsleistungen</li>
+        <li>Angaben zu Übungen und Trainingsgewichten</li>
+        <li>Aktivitäts- und Streak-Daten</li>
+        <li>Interaktionen mit KI-Funktionen</li>
+        <li>Chatverläufe mit dem AI Coach, sofern diese gespeichert werden</li>
+      </ul>
+      <p>Diese Daten dienen dazu, Trainingsfortschritte nachvollziehbar zu machen und Trainingspläne entsprechend anzupassen.</p>
+
+      <h3>3.4 Freitextangaben und freiwillige Informationen</h3>
+      <p>Nutzer können im Rahmen der App gegebenenfalls eigene Texte und Informationen eingeben, beispielsweise über den AI Coach.</p>
+      <p>Dabei können auch personenbezogene oder gesundheitlich relevante Angaben übermittelt werden.</p>
+      <p>Nutzer sollten keine Informationen eingeben, die für die Nutzung der jeweiligen Funktion nicht erforderlich sind.</p>
+    </section>
+
+    <section>
+      <h2>4. Verarbeitung durch künstliche Intelligenz (OpenAI)</h2>
+      <p>UNIFIED AI verwendet die OpenAI API, um bestimmte Funktionen der App bereitzustellen.</p>
+      <p>Hierzu gehören insbesondere die Erstellung und Anpassung individueller Trainingspläne sowie KI-gestützte Coaching-Funktionen.</p>
+      <p>Dafür können folgende Informationen an OpenAI übermittelt werden:</p>
+      <ul>
+        <li>Sportart und Trainingsniveau</li>
+        <li>Persönliche Trainingsziele</li>
+        <li>Körpergröße und Körpergewicht</li>
+        <li>Alter und weitere Angaben aus dem Onboarding</li>
+        <li>Trainingshistorie und Trainingsleistungen</li>
+        <li>Vom Nutzer eingegebene Nachrichten und Informationen, soweit sie für die jeweilige KI-Funktion benötigt werden</li>
+      </ul>
+      <p>Die übermittelten Daten werden von OpenAI verarbeitet, um die angeforderte KI-Funktion bereitzustellen.</p>
+      <p>OpenAI ist ein eigenständiger Anbieter und verarbeitet die übermittelten Daten nach seinen eigenen Datenschutzbestimmungen und den für die API geltenden Vertragsbedingungen.</p>
+      <p>Nach den Angaben von OpenAI werden API-Eingaben und -Ausgaben standardmäßig nicht zum Training der Modelle verwendet, sofern der API-Kunde einer solchen Verwendung nicht ausdrücklich zugestimmt hat.</p>
+      <p>Weitere Informationen:</p>
+      <ul>
+        <li><a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">https://openai.com/policies/privacy-policy/</a></li>
+        <li><a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener noreferrer">https://developers.openai.com/api/docs/guides/your-data</a></li>
+      </ul>
+      <p>Rechtsgrundlage ist, abhängig von der jeweiligen Funktion, Art. 6 Abs. 1 lit. b DSGVO. Soweit besondere Kategorien personenbezogener Daten verarbeitet werden, ist zusätzlich eine geeignete Rechtsgrundlage nach Art. 9 DSGVO erforderlich.</p>
+    </section>
+
+    <section>
+      <h2>5. Verwendung von Firebase und Google-Diensten</h2>
+      <p>UNIFIED AI verwendet Dienste von Google Firebase zur technischen Bereitstellung und Verwaltung der Anwendung.</p>
+      <p>Dabei kommen insbesondere folgende Dienste zum Einsatz:</p>
+
+      <h3>5.1 Firebase Authentication</h3>
+      <p>Firebase Authentication wird zur Registrierung, Anmeldung und Verwaltung von Benutzerkonten verwendet.</p>
+      <p>Dabei werden insbesondere E-Mail-Adressen und Authentifizierungsdaten verarbeitet.</p>
+
+      <h3>5.2 Cloud Firestore</h3>
+      <p>Cloud Firestore dient als Datenbank zur Speicherung von Benutzerinformationen, Trainingsdaten und weiteren App-Inhalten.</p>
+
+      <h3>5.3 Firebase Analytics</h3>
+      <p>Firebase Analytics kann zur statistischen Auswertung der App-Nutzung eingesetzt werden.</p>
+      <p>Zum Zeitpunkt der Erstellung dieser Datenschutzerklärung wird dieser Dienst nach aktuellem Kenntnisstand nicht aktiv zur Auswertung genutzt. Sollte er aktiviert werden, erfolgt die Verarbeitung entsprechend den dann geltenden Datenschutz- und Einwilligungsanforderungen.</p>
+
+      <h3>5.4 Firebase Cloud Messaging</h3>
+      <p>Sofern Push-Benachrichtigungen aktiviert werden, kann Firebase Cloud Messaging zur Übermittlung von Benachrichtigungen eingesetzt werden.</p>
+      <p>Die tatsächliche Nutzung dieses Dienstes richtet sich nach der technischen Konfiguration der App.</p>
+
+      <p>Weitere Informationen:</p>
+      <ul>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+      </ul>
+      <p>Rechtsgrundlage ist je nach Funktion Art. 6 Abs. 1 lit. b DSGVO oder eine andere einschlägige Rechtsgrundlage.</p>
+    </section>
+
+    <section>
+      <h2>6. Werbung durch Google AdMob</h2>
+      <p>UNIFIED AI verwendet Google AdMob zur Einbindung und Anzeige von Werbung innerhalb der Anwendung.</p>
+      <p>Im Rahmen der Werbeauslieferung können personenbezogene und gerätebezogene Informationen verarbeitet werden.</p>
+      <p>Hierzu können insbesondere gehören:</p>
+      <ul>
+        <li>IP-Adresse</li>
+        <li>Geräte- und Werbekennungen</li>
+        <li>Informationen über das verwendete Gerät</li>
+        <li>Informationen über die Nutzung der App</li>
+        <li>Informationen zur Interaktion mit Werbeanzeigen</li>
+        <li>Technische Informationen zur Werbeauslieferung</li>
+      </ul>
+      <p>Die Datenverarbeitung erfolgt durch Google und gegebenenfalls weitere von Google eingebundene Werbepartner.</p>
+      <p>Je nach Einstellungen und erteilter Einwilligung kann personalisierte oder nicht personalisierte Werbung angezeigt werden.</p>
+      <p>Soweit für die Verarbeitung eine Einwilligung erforderlich ist, wird diese vor Beginn der entsprechenden Verarbeitung eingeholt. Nutzer können ihre Einwilligungsentscheidungen im Rahmen der verfügbaren Datenschutzfunktionen verwalten und widerrufen.</p>
+      <p>Weitere Informationen:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        <li><a href="https://support.google.com/admob/" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/</a></li>
+      </ul>
+      <p>Rechtsgrundlage ist insbesondere Art. 6 Abs. 1 lit. a DSGVO, soweit eine Einwilligung erforderlich ist.</p>
+    </section>
+
+    <section>
+      <h2>7. Hosting und technische Bereitstellung</h2>
+      <p>Die App wird unter Verwendung von FlutterFlow entwickelt und über die zugehörige technische Infrastruktur bereitgestellt.</p>
+      <p>Firebase-Dienste werden zur Speicherung und Verarbeitung der App-Daten eingesetzt.</p>
+      <p>Die Datenschutzerklärung wird über eine GitHub-Pages-Webseite öffentlich zugänglich gemacht.</p>
+      <p>Beim Aufruf der Webseite können technisch notwendige Informationen durch den Hosting-Anbieter verarbeitet werden. Hierzu können insbesondere IP-Adressen, Zeitpunkte des Zugriffs und technische Zugriffsinformationen gehören.</p>
+      <p>Weitere Informationen zum Datenschutz bei GitHub:</p>
+      <ul>
+        <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>8. Besondere Kategorien personenbezogener Daten</h2>
+      <p>Im Rahmen der Nutzung von UNIFIED AI können Informationen verarbeitet werden, die Rückschlüsse auf den körperlichen Zustand oder die Gesundheit eines Nutzers ermöglichen.</p>
+      <p>Dies kann insbesondere dann der Fall sein, wenn Nutzer freiwillig Angaben zu Verletzungen, körperlichen Einschränkungen oder gesundheitlichen Voraussetzungen machen.</p>
+      <p>Soweit solche Informationen Gesundheitsdaten im Sinne von Art. 9 DSGVO darstellen, handelt es sich um besonders geschützte personenbezogene Daten.</p>
+      <p>Eine Verarbeitung solcher Daten erfolgt nur, wenn hierfür eine entsprechende Rechtsgrundlage vorliegt, insbesondere eine ausdrückliche Einwilligung gemäß Art. 9 Abs. 2 lit. a DSGVO, sofern diese Rechtsgrundlage einschlägig ist.</p>
+      <p>Die Einwilligung muss freiwillig, informiert, eindeutig und ausdrücklich erfolgen.</p>
+    </section>
+
+    <section>
+      <h2>9. Weitergabe personenbezogener Daten</h2>
+      <p>Eine Weitergabe personenbezogener Daten erfolgt nur, soweit dies zur Bereitstellung der App, zur Erfüllung vertraglicher Verpflichtungen, aufgrund gesetzlicher Verpflichtungen oder auf Grundlage einer wirksamen Einwilligung erforderlich ist.</p>
+      <p>Zu den eingesetzten beziehungsweise vorgesehenen Dienstleistern gehören insbesondere:</p>
+      <ul>
+        <li>Google Firebase</li>
+        <li>Google AdMob</li>
+        <li>OpenAI</li>
+        <li>GitHub Pages als Hosting-Anbieter der Datenschutzerklärung</li>
+      </ul>
+      <p>Eine Weitergabe zu eigenen Werbezwecken Dritter erfolgt nicht außerhalb der beschriebenen Werbe- und Analysefunktionen.</p>
+    </section>
+
+    <section>
+      <h2>10. Datenübermittlung in Drittländer</h2>
+      <p>Bei der Nutzung externer Dienstleister kann eine Verarbeitung personenbezogener Daten außerhalb der Europäischen Union beziehungsweise des Europäischen Wirtschaftsraums nicht ausgeschlossen werden.</p>
+      <p>Dies betrifft insbesondere Anbieter mit Sitz in den USA oder mit internationaler Infrastruktur.</p>
+      <p>Eine Übermittlung erfolgt nur unter Einhaltung der Voraussetzungen der Art. 44 ff. DSGVO.</p>
+      <p>Hierzu können insbesondere Angemessenheitsbeschlüsse, das EU-US Data Privacy Framework oder geeignete Garantien wie Standardvertragsklauseln gehören, soweit diese im konkreten Fall anwendbar sind.</p>
+    </section>
+
+    <section>
+      <h2>11. Speicherdauer</h2>
+      <p>Personenbezogene Daten werden nur so lange gespeichert, wie dies für die jeweiligen Verarbeitungszwecke erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen.</p>
+      <p>Nach Wegfall des jeweiligen Zwecks beziehungsweise nach wirksamer Löschungsanforderung werden die Daten gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten oder sonstigen rechtmäßigen Gründe für eine weitere Speicherung bestehen.</p>
+      <p>Auch bei externen Dienstleistern können eigene Aufbewahrungsfristen gelten.</p>
+    </section>
+
+    <section>
+      <h2>12. Löschung des Benutzerkontos</h2>
+      <p>Nutzer können die Löschung ihres UNIFIED-AI-Benutzerkontos direkt innerhalb der Anwendung veranlassen.</p>
+      <p>Die Löschung betrifft insbesondere das Benutzerkonto in Firebase Authentication sowie die damit verbundenen personenbezogenen Datensätze in Cloud Firestore, soweit diese von der Löschfunktion erfasst werden.</p>
+      <p>Eine externe Möglichkeit zur Beantragung der Kontolöschung wird zusätzlich unter einer gesonderten Webseite bereitgestellt:</p>
+      <p><span class="placeholder">[URL DER ACCOUNT-LÖSCHUNGSSEITE EINFÜGEN]</span></p>
+      <p>Daten, die aufgrund gesetzlicher Verpflichtungen aufbewahrt werden müssen oder aus anderen rechtmäßigen Gründen weiterhin gespeichert werden dürfen, können von der unmittelbaren Löschung ausgenommen sein.</p>
+    </section>
+
+    <section>
+      <h2>13. Rechte der betroffenen Personen</h2>
+      <p>Nutzer haben nach Maßgabe der gesetzlichen Voraussetzungen folgende Rechte:</p>
+      <ul>
+        <li><strong>Auskunft (Art. 15 DSGVO):</strong> Recht auf Auskunft über die verarbeiteten personenbezogenen Daten.</li>
+        <li><strong>Berichtigung (Art. 16 DSGVO):</strong> Recht auf Korrektur unrichtiger Daten.</li>
+        <li><strong>Löschung (Art. 17 DSGVO):</strong> Recht auf Löschung personenbezogener Daten.</li>
+        <li><strong>Einschränkung (Art. 18 DSGVO):</strong> Recht auf Einschränkung der Verarbeitung.</li>
+        <li><strong>Datenübertragbarkeit (Art. 20 DSGVO):</strong> Recht auf Erhalt bestimmter personenbezogener Daten in einem strukturierten Format.</li>
+        <li><strong>Widerspruch (Art. 21 DSGVO):</strong> Recht auf Widerspruch gegen bestimmte Verarbeitungen.</li>
+        <li><strong>Widerruf (Art. 7 Abs. 3 DSGVO):</strong> Recht, eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen.</li>
+      </ul>
+      <p>Zur Wahrnehmung dieser Rechte können sich Nutzer an folgende E-Mail-Adresse wenden:</p>
+      <p><a href="mailto:unified@gmx.de">unified@gmx.de</a></p>
+    </section>
+
+    <section>
+      <h2>14. Beschwerderecht bei einer Datenschutzaufsichtsbehörde</h2>
+      <p>Betroffene Personen haben gemäß Art. 77 DSGVO das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren, wenn sie der Ansicht sind, dass die Verarbeitung ihrer personenbezogenen Daten gegen geltendes Datenschutzrecht verstößt.</p>
+      <p>Zuständig kann insbesondere die Datenschutzaufsichtsbehörde des Bundeslandes sein, in dem der Verantwortliche seinen Sitz hat.</p>
+    </section>
+
+    <section>
+      <h2>15. Mindestalter</h2>
+      <p>UNIFIED AI richtet sich an Personen ab 16 Jahren.</p>
+      <p>Personen unter 16 Jahren sollen die Anwendung nicht eigenständig nutzen und kein Benutzerkonto erstellen.</p>
+    </section>
+
+    <section>
+      <h2>16. Datensicherheit</h2>
+      <p>Wir treffen angemessene technische und organisatorische Maßnahmen, um personenbezogene Daten vor Verlust, Missbrauch, unbefugtem Zugriff und unberechtigter Offenlegung zu schützen.</p>
+      <p>Hierzu gehören insbesondere die Nutzung von Authentifizierungs- und Datenbankdiensten sowie die Beschränkung von Zugriffsrechten.</p>
+      <p>Die konkreten Schutzmaßnahmen richten sich nach dem jeweiligen technischen Stand der Anwendung.</p>
+    </section>
+
+    <section>
+      <h2>17. Änderungen dieser Datenschutzerklärung</h2>
+      <p>Wir behalten uns vor, diese Datenschutzerklärung anzupassen, wenn sich die App, die verwendeten Dienste oder die gesetzlichen Anforderungen ändern.</p>
+      <p>Es gilt jeweils die aktuelle, innerhalb der App beziehungsweise auf der zugehörigen Webseite veröffentlichte Fassung.</p>
+      <p>Bei wesentlichen Änderungen werden Nutzer im Rahmen der gesetzlichen Anforderungen informiert.</p>
+    </section>
+
+    <footer>
+      <p><strong>Kontakt bei Datenschutzfragen:</strong></p>
+      <p>
+        Maximilian Bongardt<br>
+        E-Mail: <a href="mailto:unified@gmx.de">unified@gmx.de</a>
+      </p>
+    </footer>
+  </main>
 </body>
 </html>
